@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FutureXcel Week 2 - Secure Authentication System
 
 A full-stack authentication system with secure signup/login, password hashing, and JWT token-based sessions.
@@ -243,3 +244,6 @@ ISC
 
 **Built by [Your Name]** - Update in `client/src/components/Footer.js`
 
+=======
+# Internship-week2
+>>>>>>> caf8029f94e84c6df81490903d686b04600eb632
